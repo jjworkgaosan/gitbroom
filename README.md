@@ -16,6 +16,8 @@ Safely sweep merged and stale git branches. **Dry-run by default.**
 
 </div>
 
+> **The toolkit:** [envlens](https://github.com/jjworkgaosan/envlens) · [gitbroom](https://github.com/jjworkgaosan/gitbroom) · [mdguard](https://github.com/jjworkgaosan/mdguard) · [website](https://jjworkgaosan.github.io/)
+
 ## The problem
 
 Every long-lived repo ends up with dozens of forgotten branches — `fix/login`, `test-2`, `experiment/new-parser`. Deleting them by hand is tedious, and `git branch -D` on the wrong one is scary. `gitbroom` shows you exactly what it *would* delete, then cleans up once you approve.
